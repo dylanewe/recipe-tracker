@@ -1,0 +1,19 @@
+:root { color-scheme: light dark; font-synthesis: none; }
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+h1, h2, h3, p { margin: 0; }
+a { color: inherit; text-underline-offset: .22em; }
+
+/* Layout patterns shared by the app routes; visual primitives live in supper.css. */
+.app-stack { display: grid; gap: var(--sn-space-4); min-width: 0; }
+.app-line { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sn-space-2) var(--sn-space-3); }
+.app-line--spread { justify-content: space-between; }
+.app-page-head { display: grid; gap: var(--sn-space-2); margin-bottom: var(--sn-space-6); }
+.app-page-head > p { max-width: 65ch; overflow-wrap: anywhere; }
+.app-page-head > .sn-eyebrow { color: var(--sn-action); }
+.app-back { margin-bottom: var(--sn-space-3); margin-inline-start: calc(-1 * var(--sn-space-3)); }
+.app-prose { white-space: pre-wrap; overflow-wrap: anywhere; }
+.app-editor { max-width: 56rem; margin-inline: auto; }
