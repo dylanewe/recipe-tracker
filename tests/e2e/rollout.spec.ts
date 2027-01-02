@@ -13,7 +13,9 @@ test('shares the kit shell, keyboard navigation, theme and recovery across route
   await expect(shell).toHaveCSS('background-color', original);
   await expect(page.getByRole('banner')).toHaveClass(/\bsn-tray\b/);
   const skip = page.getByRole('link', { name: 'Skip to content' });
-  const brand = page.getByRole('link', { name: 'Supper Notes recipe box' });
+  const brand = page.getByRole('link', { name: 'Mise recipe box' });
+  await expect(brand).toHaveText('Mise');
+  await expect(page).toHaveTitle('Recipe box · Mise');
   const theme = page.getByRole('button', { name: 'Dark mode', exact: true });
   await page.keyboard.press(tab);
   await expect(skip).toBeFocused();

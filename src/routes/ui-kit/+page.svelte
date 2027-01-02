@@ -70,13 +70,13 @@
 </script>
 
 <svelte:head>
-  <title>Kitchen workbench · Supper Notes UI kit</title>
-  <meta name="description" content="Explore the reusable Supper Notes design system with a hands-on recipe and live controls." />
+  <title>Kitchen workbench · Mise UI kit</title>
+  <meta name="description" content="Explore the reusable Mise design system with a hands-on recipe and live controls." />
 </svelte:head>
 
 <header class="intro">
   <div>
-    <p class="sn-eyebrow kit-kicker"><span></span> Supper Notes / UI kit</p>
+    <p class="sn-eyebrow kit-kicker"><span></span> Mise / UI kit</p>
     <h1 class="sn-display">Kitchen workbench</h1>
     <p class="intro-copy">A live design system for cooking and keeping recipes.</p>
   </div>
@@ -147,8 +147,9 @@
     <div class="foundation-detail">
       <div class="type-spec">
         <h3 class="sn-title">Type scale</h3>
-        <p class="sn-help">DM Sans for reading. Mono for labels. Tabular numerals for amounts.</p>
+        <p class="sn-help">Oleo Script for the wordmark. DM Sans for reading. Mono for labels. Tabular numerals for amounts.</p>
         <ul role="list">
+          <li><code class="sn-code">.sn-wordmark</code><span class="sn-wordmark">Mise</span></li>
           {#each sizes as [name, token, sample] (token)}
             <li><code class="sn-code">--sn-type-{token}</code><span class={`type-${token}`} style:font-size={`var(--sn-type-${token})`}>{sample}<span class="sn-visually-hidden"> ({name})</span></span></li>
           {/each}

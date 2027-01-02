@@ -1,4 +1,4 @@
-# Supper Notes
+# Mise
 
 A personal recipe box for dishes worth making again. Built with SvelteKit, TypeScript, and MongoDB.
 
@@ -9,13 +9,15 @@ A personal recipe box for dishes worth making again. Built with SvelteKit, TypeS
 Requires **Node.js 22.18+** (Node 24 LTS recommended), npm, and MongoDB 8. If you already run MongoDB locally on `127.0.0.1:27017`, skip the Docker command. Otherwise, with Docker running:
 
 ```sh
-docker volume create supper-notes-data
-docker run --name supper-notes-mongo --rm -d \
+docker volume create mise-data
+docker run --name mise-mongo --rm -d \
   -p 127.0.0.1:27017:27017 \
-  -v supper-notes-data:/data/db mongo:8.0
+  -v mise-data:/data/db mongo:8.0
 ```
 
-The named volume retains your recipes when the MongoDB container stops. From the repository:
+The named volume retains your recipes when the MongoDB container stops. If you already have a recipe volume, use its existing name instead of `mise-data` in both commands.
+
+From the repository:
 
 ```sh
 npm ci
@@ -47,6 +49,8 @@ npm run build
 env -u MONGODB_URI -u MONGODB_DATABASE HOST=127.0.0.1 PORT=3000 ORIGIN=http://127.0.0.1:3000 node build/index.js
 # Open http://127.0.0.1:3000/ui-kit
 ```
+
+The header and browser tab share the chef’s hat in `static/mise.svg`. The layout bundles Oleo Script locally for the Mise wordmark (`.sn-wordmark`) and DM Sans for the rest of the interface.
 
 The root layout imports `#lib/design-system/supper.css` and provides one `.sn-system` shell for every route. Use the shared primitives inside that shell; the `--sn-*` tokens follow the device’s `color-scheme` until the user explicitly chooses a theme. Outside the layout, import `supper.css`, wrap your UI in `.sn-system`, and provide DM Sans or let it fall back to the system sans.
 

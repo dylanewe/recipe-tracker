@@ -60,6 +60,7 @@
   letter-spacing: -.045em;
   overflow-wrap: anywhere;
 }
+.sn-wordmark { font: 400 2rem/1 'Oleo Script', Georgia, serif; }
 .sn-display { font-size: var(--sn-type-display); }
 .sn-section-title { font-size: var(--sn-type-section); }
 .sn-title { font-size: var(--sn-type-title); letter-spacing: -.025em; }

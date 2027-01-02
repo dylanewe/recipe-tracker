@@ -3,10 +3,10 @@
   import Icon from '#lib/components/Icon.svelte';
 </script>
 
-<svelte:head><title>{page.status} · Supper Notes</title></svelte:head>
+<svelte:head><title>{page.status} · Mise</title></svelte:head>
 <section class="sn-card app-stack" aria-labelledby="error-heading">
   <div class="app-page-head">
-    <p class="sn-eyebrow">{page.status} · Supper Notes</p>
+    <p class="sn-eyebrow">{page.status} · Mise</p>
     <h1 class="sn-section-title" id="error-heading">{page.status === 404 ? 'A missing page' : 'The recipe box didn’t open'}</h1>
     <p class="sn-feedback sn-feedback--error">{page.status === 500 ? 'Check that MongoDB is running and the notebook environment variables are set, then try again.' : page.error?.message}</p>
   </div>

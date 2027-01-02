@@ -6,7 +6,7 @@
   let { form }: PageProps = $props();
 </script>
 
-<svelte:head><title>New recipe · Supper Notes</title></svelte:head>
+<svelte:head><title>New recipe · Mise</title></svelte:head>
 <div class="app-editor">
   <a href="/" class="sn-button sn-button--quiet app-back"><Icon name="left" size={17} /> Recipe box</a>
   <header class="app-page-head">

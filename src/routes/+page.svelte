@@ -5,7 +5,7 @@
   let { data }: PageProps = $props();
 </script>
 
-<svelte:head><title>Recipe box · Supper Notes</title><meta name="description" content="Your Supper Notes recipe box." /></svelte:head>
+<svelte:head><title>Recipe box · Mise</title><meta name="description" content="Your Mise recipe box." /></svelte:head>
 
 <header class="app-line app-line--spread collection-head">
   <div class="app-page-head">

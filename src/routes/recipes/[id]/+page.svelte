@@ -34,7 +34,7 @@
   }
 </script>
 
-<svelte:head><title>{recipe.title} · Supper Notes</title></svelte:head>
+<svelte:head><title>{recipe.title} · Mise</title></svelte:head>
 <a href="/" class="sn-button sn-button--quiet app-back"><Icon name="left" size={17} /> Recipe box</a>
 
 <div class="app-stack">

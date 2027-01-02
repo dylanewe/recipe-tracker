@@ -166,7 +166,7 @@ test('fills and rearranges a mixed recipe, retains invalid input, persists and s
   await expect(page.getByLabel(/Recipe title/)).toBeFocused();
   await expect(errors.getByRole('link', { name: /Use a positive amount/ })).toBeVisible();
   expect(dialogs.seen).toEqual([]);
-  await activate(page.getByRole('link', { name: 'Supper Notes recipe box' }));
+  await activate(page.getByRole('link', { name: 'Mise recipe box' }));
   await expect.poll(() => dialogs.seen).toEqual(['confirm']);
   await expect(page).toHaveURL('/recipes/new#title');
   await expect(errors).toBeVisible();
@@ -450,7 +450,7 @@ test('a late save redirect does not pull the cook back after leaving for the rec
     await expect(saving).toBeDisabled();
     await expect(saving).toHaveAttribute('aria-busy', 'true');
     await saving.evaluate((button: HTMLButtonElement) => button.form?.requestSubmit());
-    await page.getByRole('link', { name: 'Supper Notes recipe box' }).click();
+    await page.getByRole('link', { name: 'Mise recipe box' }).click();
     await expect(page).toHaveURL('/');
     await expect(page.getByRole('link', { name: title })).toBeVisible();
     expect(dialogs.seen).toEqual(['confirm']);

@@ -8,7 +8,7 @@ kitTest('shows the kit with no MongoDB, navigates sections, and persists the app
   const result = await page.goto('/ui-kit');
   expect(result?.status()).toBe(200);
   await expect(page.getByRole('heading', { level: 1, name: 'Kitchen workbench' })).toBeVisible();
-  if (!hasTouch) await page.getByRole('link', { name: 'Supper Notes recipe box' }).hover();
+  if (!hasTouch) await page.getByRole('link', { name: 'Mise recipe box' }).hover();
 
   const theme = page.getByRole('button', { name: 'Dark mode', exact: true });
   const frame = page.locator('.sn-system');
@@ -45,7 +45,7 @@ kitTest('shows the kit with no MongoDB, navigates sections, and persists the app
 kitTest('shows contrasting citrus keyboard outlines on the header and tasting panel', async ({ page }) => {
   await page.goto('/ui-kit');
   const header = page.getByRole('banner');
-  const brand = header.getByRole('link', { name: 'Supper Notes recipe box' });
+  const brand = header.getByRole('link', { name: 'Mise recipe box' });
   const theme = header.getByRole('button', { name: 'Dark mode', exact: true });
   const panel = page.locator('.tasting-pane');
   const rating = panel.getByRole('group', { name: 'Tasting score' });

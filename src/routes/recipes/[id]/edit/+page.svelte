@@ -7,7 +7,7 @@
   const back = $derived(`/recipes/${data.id}?version=${source}`);
 </script>
 
-<svelte:head><title>Edit recipe · Supper Notes</title></svelte:head>
+<svelte:head><title>Edit recipe · Mise</title></svelte:head>
 <div class="app-editor">
   <a href={back} class="sn-button sn-button--quiet app-back"><Icon name="left" size={17} /> Back to v{source}</a>
   <header class="app-page-head">
